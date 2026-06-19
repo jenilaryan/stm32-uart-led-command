@@ -1,0 +1,18 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+
+# Eclipse/CubeIDE
+.metadata/
+
+# Build artifacts
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.su
+
+# Launch files
+*.launch
